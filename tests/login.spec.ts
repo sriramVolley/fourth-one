@@ -35,6 +35,7 @@ test.only("test",async({page})=>{
       await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html')
       await Productpage.products();
       //await expect(productpage.)
+      console.log('hai ram')
 
 });
 
